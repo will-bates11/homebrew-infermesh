@@ -1,7 +1,6 @@
 class Infermesh < Formula
   desc "Peer-to-peer mesh that routes LLM requests across your machines"
   homepage "https://github.com/will-bates11/infermesh"
-  version "0.1.0"
   license "MIT"
 
   on_macos do
