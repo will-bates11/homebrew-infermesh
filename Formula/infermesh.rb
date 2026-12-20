@@ -5,19 +5,19 @@ class Infermesh < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/will-bates11/infermesh/releases/download/v0.1.0/infermesh-macos-aarch64.tar.gz"
-      sha256 "d43d96bfb4a4297a835a28821114986a0c9884b88954922ee5f06913c66cf134"
+      url "https://github.com/will-bates11/infermesh/releases/download/v0.1.1/infermesh-macos-aarch64.tar.gz"
+      sha256 "e11c9b58fda0d632642884faf7bab65eee9f4f1c4af769dab336428890a102bf"
     end
     on_intel do
-      url "https://github.com/will-bates11/infermesh/releases/download/v0.1.0/infermesh-macos-x86_64.tar.gz"
-      sha256 "891bfd1657fc593a90dd5cbb0c6b6e19681fd1bf5dc344e3e39b03e6ef929214"
+      url "https://github.com/will-bates11/infermesh/releases/download/v0.1.1/infermesh-macos-x86_64.tar.gz"
+      sha256 "0a42663046b196fad04a2f8d2934c4dcd120c4123ab7c3ee43c81656e6dde53b"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/will-bates11/infermesh/releases/download/v0.1.0/infermesh-linux-x86_64.tar.gz"
-      sha256 "c00f7efdea32ec0fb0998e7c341d1e8458f9727ee2cee2cb126d6c1dcc610157"
+      url "https://github.com/will-bates11/infermesh/releases/download/v0.1.1/infermesh-linux-x86_64.tar.gz"
+      sha256 "6413d6c06d3f4bb998476128e7ac6543edaa9468a23973bbc579c692a23f3976"
     end
   end
 
